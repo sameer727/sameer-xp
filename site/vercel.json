@@ -5,6 +5,7 @@
   "redirects":[{"source":"/","destination":"/room","permanent":false}],
   "rewrites": [
     { "source": "/admin", "destination": "/admin/index.html" },
+    {"source":"/desktop","destination":"/index.html"},
     { "source": "/hi/:slug", "destination": "/room" }
   ],
   "functions": {
