@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects":[{"source":"/","destination":"/room","permanent":false}],
+  "redirects":[{"source":"/","missing":[{"type":"query","key":"desktop"}],"destination":"/room","permanent":false}],
   "rewrites": [
     { "source": "/admin", "destination": "/admin/index.html" },
     {"source":"/desktop","destination":"/index.html"},
