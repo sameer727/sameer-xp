@@ -319,7 +319,7 @@ S(cyl('cam_dial', 0.012, 0.01, (CX + 0.04, CY + 0.015, DZ + 0.09), metal))
 # standing books with spine titles, varied sizes, one leaning; a lying stack on the right
 gilt = mat('gilt', (0.75, 0.58, 0.22), 0.35, metal=0.8)
 spine_ink = mat('spineInk', (0.92, 0.90, 0.84), 0.6)
-titles = ['PR STRATEGY', 'BRANDING', 'STORY', 'SEO', 'PHOTOGRAPHY', 'IRELAND']
+titles = ['PR STRATEGY', 'BRANDING', 'STORY', 'SEO', 'PHOTOGRAPHY', 'INDIA']
 bx = -0.67
 for i, (w, h, d) in enumerate([(0.030, 0.235, 0.16), (0.038, 0.205, 0.15), (0.026, 0.25, 0.17), (0.044, 0.19, 0.14), (0.032, 0.22, 0.155)]):
     tilt = (0.0, 0.0, 0.03, 0.0, -0.02)[i]
