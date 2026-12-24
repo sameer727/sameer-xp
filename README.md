@@ -2,7 +2,7 @@
 
 An interactive developer portfolio you walk into. The page opens on a 3D bedroom at dusk; click the old CRT monitor and the camera pushes in until the screen fills the view, where a Windows XP-style desktop (built with three.js) holds my résumé, projects, games, and a guestbook.
 
-Portfolio of **Sameer Kumar** (B.Tech CSE at SRM AP University — Full-Stack, AI/ML & RAG), built on top of the open-source [kayzee-xp](https://github.com/lefotugrapher/kayzee-xp) 3D room and desktop shell.
+Portfolio of **Sameer Kumar** (B.Tech CSE at SRM AP University — Full-Stack, AI/ML & RAG), built on top of the open-source [sameer-xp](https://github.com/sameer727/sameer-xp) 3D room and desktop shell.
 
 ![The room](media/snapshots/26-web-moody-lights-low.jpg)
 
@@ -83,9 +83,3 @@ From first blockout to the finished room. All 38 stages are in [`media/snapshots
 | ![Blockout](media/snapshots/01-blockout.jpg) Blockout | ![Real materials](media/snapshots/05-fixes-and-real-materials.jpg) Real materials | ![Golden hour](media/snapshots/13-moodier-final-look.jpg) Golden hour |
 | ![Dusk, lights lowered](media/snapshots/25-moody-tuned.jpg) Dusk, lights lowered | ![Lamp off](media/snapshots/28-web-lamp-switched-off.jpg) Lamp off | ![Live site on the glass](media/snapshots/27-web-live-site-exact-fit.jpg) Live site on the glass |
 | ![Fast lane](media/snapshots/29-web-fast-lane.jpg) Fast lane | ![New games](media/snapshots/36-site-four-new-games.jpg) New games | ![Projects](media/snapshots/38-site-ten-projects-with-previews.jpg) Projects |
-
-## Credits
-
-- Based on [Kayzee XP](https://github.com/lefotugrapher/kayzee-xp), including the Blender room renders, push-in video, XP desktop engine, and mini-games.
-- Portfolio data, résumé PDF, project metadata, and project screenshots are sourced from Sameer Kumar's resume and GitHub repositories ([`sameer727`](https://github.com/sameer727)).
-- Note: The wall posters and desk prints baked into the existing 3D room renders (`site/room/projA.jpg` and `site/room/art/`) come from the base room scene and are labeled accordingly in the lightbox.
